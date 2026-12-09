@@ -4,12 +4,6 @@
 // edit them if you want to add more project-specific details.
 const projects = [
   {
-    name: "1scripts",
-    category: "WordPress",
-    description: "Website testing, modifications, and verification of updates.",
-    technologies: "Website Testing · Modifications · Maintenance"
-  },
-  {
     name: "4dfun",
     category: "WordPress",
     description: "Website testing, modifications, and verification of updates.",
